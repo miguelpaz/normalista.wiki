@@ -22,5 +22,4 @@ If you want to update Homebrew use:
 brew update
 ```
 
-
-https://github.com/Homebrew/install
+If the errors persist you can uninstall Homebrew and install it back again. To understand how to do it refer to [Homebrew install](https://github.com/Homebrew/install) on Github.
